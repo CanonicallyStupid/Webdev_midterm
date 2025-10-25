@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>html</title>
+  </head>
+  <body class="bg-[url('assets/pastel_violet.jpg')] bg-cover bg-center bg-fixed min-h-screen">
+    <div class="max-w-6xl mx-auto px-4 pace-y-3 bg-gray-50 p-6 rounded-lg border border-gray-200">
+      <h1 class="text-3xl font-bold text-center">
+        All About HTML
+      </h1>
+      <div class="flex flex-row w-full gap-4 mt-4 mx-auto">
+        <div
+          class="flex-1 bg-purple-100 p-4 border border-purple-500 rounded text-center shadow-md hover:shadow-lg transition"
+        >
+          <a href="index.html" class="block no-underline text-black-800">
+          <h3 class="font-bold">Home</h3>
+          </a>
+        </div>
+        <div
+          class="flex-1 bg-purple-100 p-4 border border-purple-500 rounded text-center shadow-md hover:shadow-lg transition"
+        >
+        <a href="css.html" class="block no-underline text-black-800">
+          <h3 class="font-bold">CSS Content</h3>
+          </a>
+        </div>
+    </div>
+    <br />
+    <p class="text-lg text-justify mt-4 indent-8">
+        HTML (HyperText Markup Language) is the standard language for creating web
+      pages. It structures the content on the web using elements like headings,
+      paragraphs, links, images, and more. It provides the foundational framework
+      upon which web pages are built.
+    </p>
+    <br>
+    <p class="text-lg text-justify mt-4 indent-8">
+        HTML uses a system of tags and attributes to define the various parts of a
+      web page. By combining these elements, developers can create structured and meaningful web content.
+    </p>
+    <br />
+    <div class="mt-8 mb-8">
+          <h2 class="text-2xl font-extrabold text-center mb-4">HTML Tags in Application:</h2>
+          <div class="space-y-3 bg-gray-50 p-6 rounded-lg border border-black-200">
+            <div class="bg-white p-2 border-l-4 border-purple-500">
+              <code class="text-sm text-black-500">&lt;h1&gt; to &lt;h6&gt;</code>
+              <h3 class="text-xl font-semibold mt-1">This is a Heading (H3)</h3>
+            </div>
+            <div class="bg-white p-2 border-l-4 border-green-500">
+              <code class="text-sm text-green-600">&lt;p&gt;</code>
+              <p class="mt-1 text-base italic">This is a Paragraph of text, holding descriptive content.</p>
+            </div><div class="bg-white p-2 border-l-4 border-blue-500">
+              <code class="text-sm text-blue-600">&lt;a href="..."&gt;</code>
+              <a href="#" class="text-blue-700 font-medium hover:underline mt-1 block">Click here to navigate (Hyperlink)</a>
+            </div><div class="bg-white p-2 border-l-4 border-red-500">
+              <code class="text-sm text-red-600">&lt;div&gt;</code>
+              <div class="mt-1 text-base italic">This is a Division (Div) element, used for grouping content.</div>
+            </div><div class="flex space-x-2 bg-red-100 p-1 mt-1 text-sm justify-around">
+                <span class="text-red-800">Example of &lt;div&gt;</span>
+                <span class="text-red-800">Example of &lt;div&gt;</span>
+            </div>
+                <div class="bg-white p-2 border-l-4 border-yellow-500">
+                  <code class="text-sm text-yellow-600">&lt;ul&gt; &amp; &lt;li&gt;</code>
+                  <ul class="list-disc list-inside ml-2 mt-1 text-yellow-800 text-base"><li class="text-sm">Bullet point 1</li><li class="text-sm">Bullet point 2</li></ul>
+                </div>
+                <div class="bg-white p-2 border-l-4 border-pink-500">
+                  <code class="text-sm text-pink-600">&lt;img src="..."&gt;</code>
+                  <img src="assets/meme.jpg" alt="meme" class="mt-1 border border-pink-300 rounded w-90 h-90" />
+                </div><div class="bg-white p-2 border-l-4 border-teal-500">
+                  <code class="text-sm text-teal-600">&lt;video src="..."&gt;</code>
+                  <p><iframe width="560" height="315" src="https://www.youtube.com/embed/Twi92KYddW4" title="" frameBorder="0"   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"  allowFullScreen><br></iframe></p>
+                </div><div class="bg-white p-2 border-l-4 border-gray-500">
+                  <code class="text-sm text-gray-600">&lt;form&gt;</code>
+                  <form class="mt-1">
+                    <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                    <input type="text" id="name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm focus:ring focus:ring-opacity-50" />
+                    <button type="submit" class="mt-2 bg-gray-800 text-white py-1 px-4 rounded">Submit</button>
+                  </form>
+                </div><div class="bg-white p-2 border-l-4 border-indigo-500">
+                  <code class="text-sm text-indigo-600">&lt;table&gt;</code>
+                  <table class="w-full text-sm mt-1 border border-indigo-300"><thead><tr class="bg-indigo-100"><th>Asset</th><th>Status</th></tr></thead>
+                    <tbody>
+                      <tr><td>Image</td><td>Uploaded</td></tr>
+                      <tr><td>Video</td><td>Processing</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+</div>
+                <br />
+    <p class="text-lg text-justify mt-4 indent-8">
+    Understanding HTML is essential for anyone looking to create or manage web content.
+    It provides the basic structure for web pages and is the foundation upon which CSS and JavaScript are built.
+    </p>
+    <br>
+    <p class="text-lg text-justify mt-4 indent-8">
+        Another tool that is very crucial to use it Git (not to be confused with Github), which is a version control system that helps developers track changes to their code over time.
+    It allows multiple developers to collaborate on a project, manage different versions of code, and easily revert to previous states if needed.
+    </p>
+    <br>
+    <p class="text-lg text-justify mt-4 indent-8">
+        <a href = "https://git-scm.com/docs" class="font-bold text-purple-500 hover:underline">To apply Git</a>, developers use commands such as git init to create a new repository, 
+        git add to stage changes, git commit to save changes, and git push to upload changes to a remote repository like 
+        <a href = "https://github.com" class="font-bold text-purple-500 hover:underline">GitHub</a> or <a href = "https://gitlab.com" class="font-bold text-purple-500 hover:underline">GitLab</a>.
+    </p>
+    <footer class="text-center mt-auto py-4 border-t border-gray-300 margin-top-8">
+      &copy; 2024 WebDev Guides
+    </footer>
+  </body>
+</html>
